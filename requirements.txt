@@ -1,0 +1,2 @@
+# No external dependencies for this simple app
+# This file is included for demonstration purposes
